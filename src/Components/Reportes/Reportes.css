@@ -1,0 +1,38 @@
+.reportes-container {
+  background-color: #1c1c1c;
+  color: #ffffff;
+  min-height: 100vh;
+  text-align: center;
+  padding: 50px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.reportes-container h1 {
+  font-size: 28px;
+  color: #8cf58c;
+  margin-bottom: 25px;
+}
+
+.reportes-container ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 400px;
+  background-color: #2d2d2d;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #00000080;
+}
+
+.reportes-container li {
+  padding: 15px;
+  border-bottom: 1px solid #444;
+  font-size: 18px;
+}
+
+.reportes-container li:last-child {
+  border-bottom: none;
+}
+
+.reportes-container li b {
+  color: #8cf58c;
+}
